@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ganesh </title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo"><marquee>GANESH KUMAR TIWARI</marquee></div>
+        <nav class="nav-menu" id="navMenu">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <div class="hamburger" id="hamburger">
+            <i class="fas fa-bars"></i>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="hero-section">
+            <div class="hero-content">
+                <p>Hello, I'm</p>
+                <h1>Ganesh</h1>
+                <h2>A Creative Web Developer & Designer</h2>
+                <a href="#projects" class="cta-button">View My Work</a>
+            </div>
+            <div class="hero-image">
+                <img src="c:\Users\GANESH KUMAR\OneDrive\Pictures\1757496052961.jpg" alt="Aapki Professional Photo">
+            </div>
+        </section>
+
+        <section id="about" class="section about-section">
+            <h2 class="section-title">About Me</h2>
+            <p class="about-text">
+
+I specialize in crafting interactive, visually striking websites that don’t just look good — they feel alive. From HTML/CSS wizardry to multimedia integration and SVG finesse, I bring ideas to life with clean layouts, bold color themes (think purple, orange, and electric blue), and a tech-savvy edge. Whether it’s building responsive forms, embedding audio/video, or designing cartoon-style logos, I fuse design and development to create digital experiences that stand out.
+
+I thrive on iteration, feedback, and pushing boundaries — because your brand deserves more than a template. It deserves personality.
+
+
+            </p>
+            <div class="stats-grid">
+                <div><span>3+</span> Projects Completed</div>
+                <div><span>3+</span> Happy Clients</div>
+                <div><span>2</span> Years Experience</div>
+            </div>
+        </section>
+
+        <section id="skills" class="section skills-section">
+            <h2 class="section-title">My Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-item">
+                    <i class="fab fa-html5"></i> <span>HTML5</span>
+                </div>
+                <div class="skill-item">
+                    <i class="fab fa-css3-alt"></i> <span><br>CSS3</span>
+                </div>
+                <div class="skill-item">
+                    <i class="fab fa-js"></i> <span>JavaScript </span>
+                </div>
+                <div class="skill-item">
+                    <i class="fab fa-react"></i> <span>React</span>
+                </div>
+                </div>
+        </section>
+
+        <section id="projects" class="section projects-section">
+            <h2 class="section-title">My Projects</h2>
+            <div class="project-grid">
+
+                <div class="project-card" data-project-id="1">
+                    <img src="c:\Users\GANESH KUMAR\Pictures\Screenshots\a modern e-commerce .png" alt="E-commerce Project">
+                    <div class="project-info">
+                        <h3>E-commerce Store</h3>
+                        <p>A full-stack e-commerce solution with payment integration and user authentication.</p>
+                        <button class="view-details-btn">View Details</button>
+                    </div>
+                </div>
+
+                <div class="project-card" data-project-id="2">
+                    <img src="c:\Users\GANESH KUMAR\Pictures\Screenshots\a modern blog websit.png" alt="Blog Website">
+                    <div class="project-info">
+                        <h3>Tech Blog Platform</h3>
+                        <p>A responsive blog platform built with a focus on fast loading and SEO.</p>
+                        <button class="view-details-btn">View Details</button>
+                    </div>
+                </div>
+
+                <div class="project-card" data-project-id="3">
+                    <img src="c:\Users\GANESH KUMAR\Pictures\Screenshots\a modern blog websit.png" alt="Design Portfolio">
+                    <div class="project-info">
+                        <h3>Design Agency Site</h3>
+                        <p>A sleek, interactive portfolio for a creative design agency.</p>
+                        <button class="view-details-btn">View Details</button>
+                    </div>
+                </div>
+
+                </div>
+        </section>
+
+        <section id="contact" class="section contact-section">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-container">
+                <form class="contact-form">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <textarea placeholder="Your Message" rows="5" required></textarea>
+                    <button type="submit" class="cta-button">Send Message</button>
+                </form>
+                <div class="contact-info">
+                    <p><i class="fas fa-envelope"></i> bcaganesh123@gmail.com</p>
+                    <p><i class="fas fa-phone"></i> +91 7897001390</p>
+                    <div class="social-links">
+                        <a href="#" target="_blank"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" target="_blank"><i class="fab fa-github"></i></a>
+                        <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>&copy; <span id="currentYear"></span>Ganesh Kumar Tiwari. All Rights Reserved.</p>
+    </footer>
+
+    <div id="projectModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <div id="modalDetails">
+                </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
